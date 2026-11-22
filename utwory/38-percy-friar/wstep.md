@@ -1,0 +1,15 @@
+Thomas Percy urodził się w 1729 roku w Bridgnorth w Shropshire, w rodzinie kupca. Studiował w Christ Church w Oksfordzie, został duchownym i w połowie lat pięćdziesiątych objął parafię Easton Maudit w Northamptonshire **[do weryfikacji: rok]**. Według jego własnej relacji w domu znajomego, Humphreya Pitta z Shifnal, zobaczył stary rękopis in folio pełen ballad i romansów. Służba wyrywała z niego kartki na podpałkę. Percy uratował resztę i na jej podstawie, zachęcany przez poetę Williama Shenstone'a, ułożył trzy tomy „Reliques of Ancient English Poetry” (1765). Książkę zadedykował księżnej Northumberland i przypominał przy tym o swoim rzekomym pokrewieństwie z Percymi z Northumberlandu. Zrobił potem karierę kościelną: był kapelanem księcia Northumberland, dziekanem Carlisle (1778) i biskupem Dromore w Irlandii (1782). Pod koniec życia oślepł. Zmarł w Dromore w 1811 roku.
+
+**„Reliques”.** Zbiór łączył stare ballady z rękopisu z tekstami z ulotek i z wierszami nowszych poetów, m.in. Malleta i Tickella (nr 35 i 37). Percy poprawiał i uzupełniał dawne teksty, za co później go krytykowano, ale to dzięki niemu ballada weszła do literatury wysokiej. „Reliques” czytali młody Wordsworth i Walter Scott, a w Niemczech Herder i Bürger. Percy poprawiał zbiór aż do czwartego wydania (1794), które tu przytaczamy.
+
+**Ballada z urywków.** „The Friar of Orders Gray” nie jest starą balladą, tylko utworem Percy'ego. Stoi w pierwszym tomie wśród ballad „objaśniających Szekspira”. W notce wstępnej Percy wyjaśnia, że w sztukach Szekspira jest wiele urywków dawnych ballad, których całości nie da się odtworzyć. Kilka z nich zebrał i połączył własnymi strofami w krótką opowieść. Najwięcej wziął z piosenek obłąkanej Ofelii w „Hamlecie”, ale też z „Wiele hałasu o nic”, „Króla Leara” i jednej sztuki Beaumonta i Fletchera (zob. przypisy). Rozmowa pątniczki z zakonnikiem rozpięta jest więc między cytatami, a czytelnik z epoki rozpoznawał je jak echa.
+
+**Forma.** Dwadzieścia siedem strof balladowych z rymem w wersach 2 i 4. Prawie cały utwór to dialog bez słów wprowadzających: na przemian mówią pątniczka i zakonnik, czasem po jednej strofie, czasem po kilka. W przekładzie, jak w nr 35–37: na przemian ośmio- i siedmiozgłoskowiec, rym w w. 2 i 4.
+
+**Miejsce w tomie.** Pozostałe ballady rozdziału kończą się śmiercią obojga kochanków. Ta zaczyna się od grobu („u głowy darń zielona, / u stóp kamień”), a kończy ślubem: zmarły okazuje się żywy. Percy bawi się konwencją ballady żałobnej. Daje czytelnikowi wszystkie jej obrazy (grób, mary, łzy, zimny wiatr i deszcz pod murem klasztoru), a potem je odwołuje. Echo „Wilhelma i Małgorzaty” w strofie 21 pokazuje, że wiedział, z jaką tradycją gra.
+
+**W Polsce.** Polskiego przekładu nie znaleźliśmy **[do weryfikacji: Polona]**.
+
+**Na co zwrócić uwagę:**
+- **Rozmowa z przebranym.** Zakonnik od początku wie, z kim mówi, i pociesza pątniczkę, mówiąc o sobie jak o zmarłym. Jego „mężczyźni zawsze byli zwodzicielami” (w. 65–72) to próba jej wierności.
+- **Rok próby (w. 101).** Szczęśliwe zakończenie zależy od jednego szczegółu prawa zakonnego: nowicjusz nie złożył jeszcze ślubów, więc może odejść.

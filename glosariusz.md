@@ -405,6 +405,11 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | Leinster, Liffy | Leinster, Liffey | 37 | w metrum po 2 sylaby |
 | hind | parobek | 37 | |
 | bride-men | drużbowie | 37 | |
+| friar (of orders gray) | mnich (szarego zakonu); w zwrotach: ojcze | 38 | franciszkanin; przypis |
+| cockle hat | kapelusz z muszlą | 38 | znak pielgrzyma |
+| pilgrim's weeds | strój pątniczy | 38 | |
+| year of grace | rok próby (nowicjat) | 38 | |
+| ghostly (comfort) | duchowy; tu: „Bóg pociechę przynosi” | 38 | |
 
 ## Do decyzji
 - (brak)

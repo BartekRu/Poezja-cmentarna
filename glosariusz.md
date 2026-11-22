@@ -266,6 +266,9 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | death-bell | podzwonne | 36 | por. *knell* (13), *passing bell* (29) |
 | raven (przy oknie umierającej) | kruk | 37 | zła wróżba |
 | true-love knots | węzły miłości | 37 | wstążki na grobie; przypis |
+| willow (tree) | wierzba; w refrenie nr 39: płacząca wierzba | 39 | drzewo żałoby; przymiotnik dodany dla miary |
+| death-owl | sowa śmierci | 39 | |
+| nightmares (istoty) | zmory | 39 | nocne demony, nie sny |
 
 ## Inne
 | EN | PL | Od | Uwagi |
@@ -410,6 +413,15 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | pilgrim's weeds | strój pątniczy | 38 | |
 | year of grace | rok próby (nowicjat) | 38 | |
 | ghostly (comfort) | duchowy; tu: „Bóg pociechę przynosi” | 38 | |
+| roundelay | pieśń (z refrenem) | 39 | przypis |
+| true love (o zmarłym) | miły | 39 | jak *true love* w nr 38 |
+| ouphante fairie | elfie wróżki | 39 | por. *Fayes* (23) |
+| water witches | wodne wiedźmy | 39 | |
+| reytes (water-flags) | trzciny | 39 | wg glosy Chattertona: kosaciec wodny |
+| thorn (kolec, narzędzie) | cierń | 39 | wyjątek od *thorn* = głóg (13) |
+| briers | ciernie | 39 | |
+| damsel | panna | 39 | |
+| Mynstrelles Songe | Pieśń minstrela | 39 | tytuł za spisem treści; pisownia Chattertona w oryginale bez zmian, w przekładzie bez archaizacji |
 
 ## Do decyzji
 - (brak)

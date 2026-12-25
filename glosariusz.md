@@ -278,6 +278,7 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | votive dirge | tren | 40 | por. *dirge* (5) |
 | knell (w nr 40) | żałobny dzwon | 40 | dla rymu; zwykle podzwonne (13) |
 | holy earth | święta ziemia | 41 | ziemia poświęcona (tu katedra) |
+| (dying in) bliss | szczęśliwość; „w niebie” | 42 | o zmarłych |
 
 ## Inne
 | EN | PL | Od | Uwagi |
@@ -438,6 +439,12 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | Maria (Mary Mason) | Maria | 41 | forma poetycka jak w oryginale |
 | fount (Bristol) | zdrój | 41 | Hotwells; przypis |
 | portals (of Heaven) | bramy | 41 | |
+| bark (ship, rodz. żeński) | nawa | 42 | gdy statek jest *her*; inaczej statek, łódź |
+| Albion (w nr 42) | angielski brzeg | 42 | wyjątek od Albion (25), dla metrum |
+| Elysian | elizejski | 42 | por. Elysium (31) |
+| consort (małżonek zmarłej) | małżonek | 42 | |
+| nursery | pokój dziecinny, izba | 42 | |
+| mimic shew (portret) | obraz, rysy | 42 | |
 
 ## Do decyzji
 - (brak)

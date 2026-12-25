@@ -218,6 +218,8 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | Revelation | Objawienie | 32 | |
 | Wit | Dowcip | 32 | kpiący, chłodny umysł |
 | Death and Silence | Śmierć i Cisza | 32 | *Silence* bez *Quiet* obok → Cisza, jak u Younga (8) |
+| Power (Bóg) | Moc | 40 | l. poj.; por. *Powers* = Moce (5) |
+| Slayer of himself | Samobójca | 40 | wielka litera jak w oryginale |
 
 ## Słownictwo cmentarne i żałobne
 | EN | PL | Od | Uwagi |
@@ -269,6 +271,10 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | willow (tree) | wierzba; w refrenie nr 39: płacząca wierzba | 39 | drzewo żałoby; przymiotnik dodany dla miary |
 | death-owl | sowa śmierci | 39 | |
 | nightmares (istoty) | zmory | 39 | nocne demony, nie sny |
+| suicide (osoba) | samobójca | 40 | |
+| unhallow'd shade | nieuświęcony cień | 40 | pochówek bez obrzędów (*felo de se*) |
+| votive dirge | tren | 40 | por. *dirge* (5) |
+| knell (w nr 40) | żałobny dzwon | 40 | dla rymu; zwykle podzwonne (13) |
 
 ## Inne
 | EN | PL | Od | Uwagi |
@@ -422,6 +428,10 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | briers | ciernie | 39 | |
 | damsel | panna | 39 | |
 | Mynstrelles Songe | Pieśń minstrela | 39 | tytuł za spisem treści; pisownia Chattertona w oryginale bez zmian, w przekładzie bez archaizacji |
+| shell (lira) | lira | 40 | przypis |
+| the weeping Nine | łzawe Muzy | 40 | por. *the sacred Nine* (26) |
+| cherub | cherub | 40 | |
+| Bard (wołacz) | Wieszczu | 40 | por. *bard* (5) |
 
 ## Do decyzji
 - (brak)

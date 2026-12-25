@@ -220,6 +220,8 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | Death and Silence | Śmierć i Cisza | 32 | *Silence* bez *Quiet* obok → Cisza, jak u Younga (8) |
 | Power (Bóg) | Moc | 40 | l. poj.; por. *Powers* = Moce (5) |
 | Slayer of himself | Samobójca | 40 | wielka litera jak w oryginale |
+| Duty | Powinność | 41 | |
+| Heaven | Niebo | 40 | wielką literą, gdy u autora |
 
 ## Słownictwo cmentarne i żałobne
 | EN | PL | Od | Uwagi |
@@ -275,6 +277,7 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | unhallow'd shade | nieuświęcony cień | 40 | pochówek bez obrzędów (*felo de se*) |
 | votive dirge | tren | 40 | por. *dirge* (5) |
 | knell (w nr 40) | żałobny dzwon | 40 | dla rymu; zwykle podzwonne (13) |
+| holy earth | święta ziemia | 41 | ziemia poświęcona (tu katedra) |
 
 ## Inne
 | EN | PL | Od | Uwagi |
@@ -432,6 +435,9 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | the weeping Nine | łzawe Muzy | 40 | por. *the sacred Nine* (26) |
 | cherub | cherub | 40 | |
 | Bard (wołacz) | Wieszczu | 40 | por. *bard* (5) |
+| Maria (Mary Mason) | Maria | 41 | forma poetycka jak w oryginale |
+| fount (Bristol) | zdrój | 41 | Hotwells; przypis |
+| portals (of Heaven) | bramy | 41 | |
 
 ## Do decyzji
 - (brak)

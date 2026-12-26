@@ -1,6 +1,6 @@
 # Status prac
 
-Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Prolog) oraz poz. 7 i 8 gotowe do korekty. Poz. 9 Blair, „Grób” (767 w.) oraz poz. 10–13 (Gray) gotowe do korekty; rozdział III kompletny. Rozdz. IV: poz. 14–15 (Carter) gotowe do korekty; poz. 16–19 (Warton, Collins, Cunningham, Beattie) gotowe do korekty; rozdział IV kompletny. Rozdz. V: poz. 20 (Pope), 21 (Thomson, fragmenty 145 w.), 22 (Grainger, 256 w.), 23 (J. Warton, 210 w.) i 24 (Beattie, 48 w.) gotowe do korekty; rozdział V kompletny. Rozdz. VI: poz. 25 (Dyer, 546 w.), 26 (Cunningham, 144 w.), 27 (Keate, 200 w.) i 28 (T. Warton, 92 w.) gotowe do korekty; rozdział VI kompletny. Rozdz. VII: poz. 29 (Hervey, proza, fragment „Krypta”, akap. 1–4 i 86–103) gotowa do korekty; build obsługuje prozę (`forma: proza` w karcie); poz. 30 (Bourne?, 16 w.), 31 (Blamire, 84 w.), 32 (Mason, 104 w.), 33 i 34 (Ch. Smith, sonety XLIV i XLIX, tekst wyd. 1797) gotowe do korekty; rozdział VII kompletny. Rozdz. VIII: poz. 35 i 36 (Mallet, „William and Margaret”, 68 w.; „Edwin and Emma”, 96 w.), 37 (Tickell, „Colin and Lucy”, 72 w.), 38 (Percy, „The Friar of Orders Gray”, 108 w.) i 39 (Chatterton, „Mynstrelles Songe”, 60 w.) gotowe do korekty; rozdział VIII kompletny. Rozdz. IX: poz. 40 (T. Warton, „The Suicide”, 102 w.), 41 (Mason i Gray, epitafium, 16 w.), 42 (Cowper, „On the Receipt of My Mother's Picture”, 121 w.) i 43 (Cowper, „The Castaway”, 66 w.) gotowe do korekty; rozdział IX kompletny. **Wszystkie 43 utwory mają pełne opracowanie (wstęp, przekład, motto, przypisy, słownik); czekają na korektę Tomka.** Następny: faza 3 (uzupełnienie wstępu ogólnego, noty o autorach, aneks „Polska recepcja”, indeks pierwszych wersów, źródła). Oryginały poz. 14–43 w repo (surowe, z paczki Tomka; „~” = korekta słowo w słowo przy przekładzie). Liczby wersów 14–43 sprawdzone (zob. `zrodlo.md`). Ilustracje: zasady, lista miejsc i ocena jakości w `ilustracje/README.md` i `ilustracje/zrodla.md`; wgrane rozdz. I–III i nr 1–10 (za małe: nr 5, 6, 10).
+Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Prolog) oraz poz. 7 i 8 gotowe do korekty. Poz. 9 Blair, „Grób” (767 w.) oraz poz. 10–13 (Gray) gotowe do korekty; rozdział III kompletny. Rozdz. IV: poz. 14–15 (Carter) gotowe do korekty; poz. 16–19 (Warton, Collins, Cunningham, Beattie) gotowe do korekty; rozdział IV kompletny. Rozdz. V: poz. 20 (Pope), 21 (Thomson, fragmenty 145 w.), 22 (Grainger, 256 w.), 23 (J. Warton, 210 w.) i 24 (Beattie, 48 w.) gotowe do korekty; rozdział V kompletny. Rozdz. VI: poz. 25 (Dyer, 546 w.), 26 (Cunningham, 144 w.), 27 (Keate, 200 w.) i 28 (T. Warton, 92 w.) gotowe do korekty; rozdział VI kompletny. Rozdz. VII: poz. 29 (Hervey, proza, fragment „Krypta”, akap. 1–4 i 86–103) gotowa do korekty; build obsługuje prozę (`forma: proza` w karcie); poz. 30 (Bourne?, 16 w.), 31 (Blamire, 84 w.), 32 (Mason, 104 w.), 33 i 34 (Ch. Smith, sonety XLIV i XLIX, tekst wyd. 1797) gotowe do korekty; rozdział VII kompletny. Rozdz. VIII: poz. 35 i 36 (Mallet, „William and Margaret”, 68 w.; „Edwin and Emma”, 96 w.), 37 (Tickell, „Colin and Lucy”, 72 w.), 38 (Percy, „The Friar of Orders Gray”, 108 w.) i 39 (Chatterton, „Mynstrelles Songe”, 60 w.) gotowe do korekty; rozdział VIII kompletny. Rozdz. IX: poz. 40 (T. Warton, „The Suicide”, 102 w.), 41 (Mason i Gray, epitafium, 16 w.), 42 (Cowper, „On the Receipt of My Mother's Picture”, 121 w.) i 43 (Cowper, „The Castaway”, 66 w.) gotowe do korekty; rozdział IX kompletny. **Wszystkie 43 utwory mają pełne opracowanie (wstęp, przekład, motto, przypisy, słownik); czekają na korektę Tomka.** W toku: faza 3, tabela niżej (uzupełnienie wstępu ogólnego, noty o autorach, aneks „Polska recepcja”, indeks pierwszych wersów, źródła). Oryginały poz. 14–43 w repo (surowe, z paczki Tomka; „~” = korekta słowo w słowo przy przekładzie). Liczby wersów 14–43 sprawdzone (zob. `zrodlo.md`). Ilustracje: zasady, lista miejsc i ocena jakości w `ilustracje/README.md` i `ilustracje/zrodla.md`; wgrane rozdz. I–III i nr 1–10 (za małe: nr 5, 6, 10).
 
 **Legenda:** ✓ zrobione · ~ częściowo / do weryfikacji · – nie zaczęte · K = czeka na korektę Tomka
 
@@ -58,6 +58,27 @@ Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Pro
 | 41 | Mason (w. 13–16 Gray), Epitaph on Mrs. Mason | ✓ 16 w. (napis z pomnika wg Bradshawa 1891; porówn. z Pearchem 1770) | ~ (–; Polona do spr.) | ✓ | ✓ | ✓ | ✓ | – (propozycja w karcie) | K |
 | 42 | Cowper, On the Receipt of My Mother's Picture | ✓ 121 w. (1798 wg RPO; interpunkcja wyrównana 2026-12-26) | ~ (–; Polona do spr.) | ✓ | ✓ | ✓ | ✓ | – (propozycja w karcie) | K |
 | 43 | Cowper, The Castaway | ✓ 66 w. (Hayley 1803–1804 wg RPO) | ~ (–; Polona do spr.) | ✓ | ✓ | ✓ | ✓ | – (propozycja w karcie) | K |
+
+## Faza 3: elementy całego tomu
+Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, push, raport i „Kontynuuj” Tomka.
+
+| Zad. | Element | Miejsce w tomie | Plik | Stan |
+|---|---|---|---|---|
+| A | Aneks „Polska recepcja” | cz. I, po rozdz. IX | `dodatki/aneks/` | ~ skany znalezione w Polonie; czeka na decyzje Tomka (transkrypcja, Rydzewski, przypisy) |
+| B | Noty o autorach (28) | cz. I, po aneksie | `dodatki/noty-o-autorach.md` | – |
+| C | Indeks pierwszych wersów (EN, PL) | koniec tomu | generowany przez build | – |
+| D | Wstęp ogólny | początek cz. I | `wprowadzenie/02-wstep.md` | ~ szkic do rozbudowy (2000–3000 słów) |
+| E | Od tłumacza | początek cz. I | `wprowadzenie/01-od-tlumacza.md` | ~ szkic do uzgodnienia z praktyką (500–800 słów) |
+| F | Bibliografia opracowań | koniec tomu | do ustalenia | – (źródła tekstów i ilustracji składa build) |
+| G | Tytuł i kolofon | strona tytułowa, koniec tomu | `dodatki/kolofon.md` | – (propozycje dla Tomka) |
+| H | Build (docx, epub) i README | – | `build/`, `README.md` | – |
+
+**Ustalenia wstępne do A i B (2026-12-26):**
+- Niemcewicz: *Pisma rozmaite współczesnych wierszem i prozą*, t. 2 (= *Juliana Niemcewicza pism różnych wierszem i prozą* t. 1), Warszawa 1803, egz. BN: https://polona.pl/item-view/c261dc40-94b6-43f7-9e12-beb46a282d8f?page=558 (początek Elegii na s. 537 = skan 559; sprawdzone na skanie). Sygnatura **[do weryfikacji]**.
+- Dmochowski, „Noc pierwsza”: w tomie *Sąd ostateczny, poema Edwarda Junga Anglika, z przydaniem pierwszey iego Nocy i kilku ułomków Miltona*, 1805, egz. BN: https://polona.pl/item-view/02f94513-0e08-428d-b921-69cce4268bf8 . Druki z 1798 i 1803 roku podaje wydanie UwB 2016; egzemplarzy jeszcze nie znaleziono **[do sprawdzenia]**.
+- Rydzewski: *Nocy Younga*, t. II, 1787, egz. BN: https://polona.pl/preview/904ecc9e-8fb2-4e34-8e36-c1d29bdfa1a3 ; t. I w Dolnośląskiej Bibliotece Cyfrowej (sygn. XVIII-10.516_1), strona odrzuca przeglądarkę Claude'a.
+- **Do poprawy:** Rydzewski miał na imię Fortunat (katalog DBC, wydanie UwB), a wstęp ogólny i wstęp do nr 8 podają „Franciszek”.
+- Autorów w kartach jest 28, nie 29: Thomas Warton występuje w dwóch zapisach.
 
 ## Otwarte sprawy
 - Poz. 4: porównać tekst z wydaniem XVIII-wiecznym (Works 1736 / Twickenham); ustalić pierwodruk.

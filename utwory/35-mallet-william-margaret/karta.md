@@ -1,7 +1,7 @@
 nr: 35
 rozdzial: VIII
 autor: David Mallet
-lata: ok. 1705–1765
+lata: 1701/1702?–1765
 tytul_pl: Wilhelm i Małgorzata
 tytul_en: William and Margaret
 rok: napisana ok. 1723; wyd. 1724 („The Plain Dealer”, nr 36, w przeróbce A. Hilla); tekst według zbioru M. Mendeza (1767)

@@ -12,7 +12,7 @@ James Hervey urodził się w 1714 roku w Hardingstone w hrabstwie Northampton, w
 
 Dalej Hervey myśli o własnej śmierci, przenosi się na Golgotę, opisuje zmartwychwstanie, wieczność i los grzeszników, a na koniec wraca do adresatki listu.
 
-**Miejsce w tomie.** To jedyna proza w antologii, ale z tej samej rodziny co poemat Blaira (nr 9) i *Myśli nocne* Younga (nr 8). Hervey wprost cytuje Younga: bicie zegara to dla niego „dzwon pogrzebowy mych zmarłych godzin” (akap. 95; Young, Noc I, w. 59). Krypta pełna tytułów i herbów to rozwinięcie „dumy herbów” z Elegii Graya (nr 13, w. 33). „Rozmyślania” przełożono na wiele języków, m.in. na francuski (1770). William Blake jeszcze w latach 20. XIX wieku namalował akwarelę *Epitome of James Hervey's Meditations among the Tombs*. Polskiego przekładu nie znaleźliśmy **[do weryfikacji: Polona]**.
+**Miejsce w tomie.** To jedyna proza w antologii, ale z tej samej rodziny co poemat Blaira (nr 9) i *Myśli nocne* Younga (nr 8). Hervey wprost cytuje Younga: bicie zegara to dla niego „dzwon pogrzebowy mych zmarłych godzin” (akap. 95; Young, Noc I, w. 58). Krypta pełna tytułów i herbów to rozwinięcie „dumy herbów” z Elegii Graya (nr 13, w. 33). „Rozmyślania” przełożono na wiele języków, m.in. na francuski (1770). William Blake jeszcze w latach 20. XIX wieku namalował akwarelę *Epitome of James Hervey's Meditations among the Tombs*. Polskiego przekładu nie znaleźliśmy **[do weryfikacji: Polona]**.
 
 **Na co zwrócić uwagę:**
 - **Teatr grozy w służbie pobożności.** Hervey prowadzi czytelnika jak przewodnik po ciemnym podziemiu: zgrzyt drzwi, echo kroków, połysk gwoździ trumien, nagłe „Słuchaj!”. Groza nie jest tu celem, tylko lekarstwem. Ma oduczyć przywiązania do tytułów, bogactwa i urody.

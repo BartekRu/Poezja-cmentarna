@@ -28,6 +28,6 @@
 - Thomas Browne, *Hydriotaphia, Urne-Buriall* (1658), rozdz. 5, wyd. J. Eason: https://penelope.uchicago.edu/hydrionoframes/hydrio5.html
 
 ## Polskie przekłady
-- **J. U. Niemcewicz**, „Elegia pisana na cmentarzu wiejskim przez P. Grey po angielsku, naśladowana ojczystym językiem”, w: *Pisma rozmaite współczesnych, wierszem i prozą*, t. 2, Warszawa 1803, s. 537–542 (według Thomas Gray Archive). Do aneksu „Polska recepcja” (domena publiczna). Egzemplarz w Polonie **[do znalezienia]**.
+- **J. U. Niemcewicz**, „Elegia pisana na cmentarzu wiejskim przez P. Grey po angielsku, naśladowana ojczystym językiem”, w: *Pisma rozmaite współczesnych, wierszem i prozą*, t. 2, Warszawa 1803, s. 537–542 (BN, sygn. I 45.077 A). W całości w aneksie „Polska recepcja” (`dodatki/aneks/01-niemcewicz-elegia/`).
 - Inne przekłady XIX- i XX-wieczne: wyszukiwanie w sieci (2026-10-09) nic nie dało **[do weryfikacji: Polona, NUKAT, antologia Barańczaka „Od Chaucera do Larkina”]**. Ewentualne przekłady chronione tylko wzmiankujemy.
 - Przekład roboczy wykonano samodzielnie, bez korzystania z istniejących przekładów polskich.

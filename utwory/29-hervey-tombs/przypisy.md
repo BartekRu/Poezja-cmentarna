@@ -11,7 +11,7 @@ tytuł | List jest skierowany do damy, której Hervey nie wymienia z nazwiska **
 92 | Krótsza od piędzi: por. Ps 39,6 („dałeś mi dni na szerokość dłoni”).
 93 | Dzwon konających (*passing bell*): w Anglii dzwoniono w kościele, gdy ktoś konał albo umarł.
 94 | Przypis Herveya: Juwenalis, *Satyry* X 172–173: *Mors sola fatetur / quantula sint hominum corpuscula* („Tylko śmierć wyznaje, jak małe są ciałka ludzi”, przekład roboczy). *Jaśnie Pan* i *Jego Książęca Mość*: w oryginale *my Lord* i *his Grace*, tytułowanie lordów i książąt.
-95 | „Dzwon pogrzebowy mych zmarłych godzin”: Young, *Myśli nocne*, Noc I, w. 59 (nr 8, w naszym przekładzie). „Odkupujcie czas”: Ef 5,16. „Liczenie dni moich i przykładanie serca do mądrości”: Ps 90,12.
+95 | „Dzwon pogrzebowy mych zmarłych godzin”: Young, *Myśli nocne*, Noc I, w. 58 (nr 8, w naszym przekładzie). „Odkupujcie czas”: Ef 5,16. „Liczenie dni moich i przykładanie serca do mądrości”: Ps 90,12.
 96 | Czarnobrewe łuki: w oryginale *black browed arches*, niskie, ciemne sklepienia. Cienie śmierci: por. Ps 23,4.
 98 | „Zapomniał swej biegłości”: Ps 137,5. Purpura i bisior: Łk 16,19 (przypowieść o bogaczu i Łazarzu). Przypis Herveya: Pwt 28,56 (o kobiecie tak delikatnej, że nie ośmieliłaby się postawić stopy na ziemi). „Mocarze się pochylają”: Koh 12,3. „Kości jak sztaby żelazne”: Hi 40,18.
 99 | Świątynia Salomona: 1 Krl 6,7 (budowano ją bez odgłosu młota i siekiery). „Dotąd dojdą, ale nie dalej”: por. Hi 38,11. Olejek i pąki róż: Mdr 2,7–8. Wiola: por. Am 6,5. Przypis Herveya: Hi 24,20 („robak słodko się nim karmi”). Wielki zrównywacz: śmierć.

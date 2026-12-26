@@ -18,13 +18,13 @@
 - „Narcissa's Tomb”, euromanticism.org (śmierć w Lyonie, pochówek na cmentarzu protestanckim, legenda ogrodu botanicznego w Montpellier, pomnik z 1819 r., Le Tourneur 1769, obraz Vafflarda 1804): https://euromanticism.org/narcissas-tomb
 - E. Kasperski, „O poezji cmentarnej – Robert Blair i Edward Young”, *Prace Filologiczne. Literaturoznawstwo* 2012 (wpływ na Novalisa; esej George Eliot 1857): https://journals.polon.uw.edu.pl/index.php/pfl/article/download/265/274
 - J. Viscomi i in. o akwarelach Blake'a (537 projektów; wyd. R. Edwardsa 1797, Noce I–IV, 43 ryciny; British Museum) **[do weryfikacji: dokładny tytuł źródła]**.
-- E. Young, *Myśli nocne*, oprac. Z. Zabielski, J. Partyka, J. Krukowska, J. Ławski, Białystok: Uniwersytet w Białymstoku 2016 (seria „Czarny Romantyzm”, t. 36), ISBN 978-83-7657-213-0: https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/13774/2/Edward_Young_Mysli_nocne.pdf
+- E. Young, *Myśli nocne*, oprac. Ł. Zabielski, J. Partyka, J. Krukowska, J. Ławski, Białystok: Uniwersytet w Białymstoku 2016 (seria „Czarny Romantyzm”, t. 36), ISBN 978-83-7657-213-0: https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/13774/2/Edward_Young_Mysli_nocne.pdf
 - Biblia (KJV), Horacy (*Carmina* I 3), Wergiliusz (*Eneida* IV), Seneka (*Ep.* 13) według tekstów domeny publicznej, do przypisów.
 
 ## Motto
 - Novalis, *Hymnen an die Nacht*, hymn 1, Projekt Gutenberg-DE: https://www.projekt-gutenberg.org/authors/novalis/books/hymnen-an-die-nacht/chapter/2
 
 ## Polskie przekłady
-- F. Rydzewski (1785), prozą, z francuskiej adaptacji Le Tourneura. Całość „Nocy” w układzie Le Tourneura.
-- F. K. Dmochowski (1798), Noc I wierszem, za pośrednictwem francuskim. Idzie do aneksu „Polska recepcja”, najlepiej według starodruku z Polony **[do zrobienia: odszukać egzemplarz]**.
+- Fortunat Rydzewski (1785), prozą, z francuskiej adaptacji Le Tourneura. Początek Nocy I w aneksie „Polska recepcja” (`dodatki/aneks/03-rydzewski-nocy-younga/`). Całość „Nocy” w układzie Le Tourneura.
+- F. K. Dmochowski (1798), Noc I wierszem, za pośrednictwem francuskim. W całości w aneksie „Polska recepcja”, według wyd. 1803 z Polony (`dodatki/aneks/02-dmochowski-noc-pierwsza/`).
 - Przekład roboczy wykonano samodzielnie, bezpośrednio z angielskiego. Nie korzystano z wydania z 2016 roku jako źródła przekładu.

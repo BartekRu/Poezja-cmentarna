@@ -1,7 +1,7 @@
 nr: 37
 rozdzial: VIII
 autor: Thomas Tickell
-lata: 1685/1686–1740
+lata: 1685–1740
 tytul_pl: Colin i Łucja
 tytul_en: Colin and Lucy
 rok: wyd. 1725 (ulotka, Dublin: „Lucy and Colin, a Song. Written in Imitation of William and Margaret”); tekst według zbioru R. Dodsleya (1763)

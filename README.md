@@ -21,6 +21,11 @@ utwory/NN-autor-tytul/
   slownik.md    hasła do słownika dawnej angielszczyzny: `wers | hasło | znaczenie`
   przypisy.md   przypisy: `wers | treść`
   zrodlo.md     wydanie bazowe, zasady edycji, bibliografia
+dodatki/        elementy całego tomu
+  aneks/        aneks „Polska recepcja”: 00-wstep.md (wstęp i przegląd przekładów) oraz katalogi NN-*/
+                z plikami karta.md (`utwor` = numer oryginału w tomie, `zrodlo` = krótki opis pod tekstem),
+                wstep.md, tekst.txt (jak pl.txt), przypisy.md, zrodlo.md
+  noty-o-autorach.md  noty: `## Nazwisko, Imię (lata)`, akapit, wiersz z numerami utworów
 rozdzialy.md    rozdziały: `nr | tytuł | ilustracja otwierająca`
 glosariusz.md   stałe odpowiedniki EN → PL
 status.md       postęp prac i otwarte sprawy

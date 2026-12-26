@@ -1,6 +1,7 @@
 // Buduje wyjscie/antologia-robocza.docx z plików źródłowych repozytorium.
 // Układ tomu:
 //   Część pierwsza (polska): karta, motto, wstęp, przekład, przypisy – bez oryginału
+//     potem aneks „Polska recepcja” (dodatki/aneks/) i noty o autorach (dodatki/noty-o-autorach.md)
 //   Część druga (angielska): oryginały w tej samej kolejności i numeracji
 //   Na końcu: Słownik dawnej angielszczyzny (zbierany z utwory/*/slownik.md), Źródła tekstów i ilustracji
 //   Ilustracje: ilustracje/rozdzial-<nr>.jpg, ilustracje/<NN>-*.jpg; podpisy w ilustracje/zrodla.md
@@ -210,7 +211,8 @@ function prose(blocks, pending = 0) {
 }
 const body = (u, blocks, pending) => (isProse(u.k) ? prose(blocks, pending) : verse(blocks, pending));
 
-const surname = (autor) => autor.split(" ").slice(-1)[0];
+// „Vincent Bourne (?)” → Bourne, „Anne Finch, hrabina Winchilsea” → Finch
+const surname = (autor) => autor.replace(/\s*\(.*\)$/, "").split(",")[0].split(" ").slice(-1)[0];
 // Pusta pagina: strony tytułowe, otwarcia części i rozdziałów (inaczej Word dziedziczy nagłówek poprzedniej sekcji)
 const blankHead = () => ({
   headers: { default: new Header({ children: [new Paragraph({})] }) },
@@ -262,9 +264,7 @@ function polishPoem(u) {
   const img = findImage(String(k.nr).padStart(2, "0"));
   if (img) kids.push(new Paragraph({ spacing: { before: 240 } }), ...illustration(img, 380));
   if (exists(D("przypisy.md"))) {
-    kids.push(heading("Przypisy"));
-    for (const [w, t] of pipeRows(D("przypisy.md")))
-      kids.push(new Paragraph({ children: [new TextRun({ text: /^(\d|[IVX]+\.\d)/.test(w) ? `${isProse(k) ? "akap." : "w."} ${w}. ` : `${w[0].toUpperCase() + w.slice(1)}. `, bold: true, size: 20 }), ...runs(t, { size: 20 })], spacing: { after: 80 }, alignment: AlignmentType.JUSTIFIED }));
+    kids.push(heading("Przypisy"), ...notes(D("przypisy.md"), k));
   }
   if (!img && k.ilustracja) kids.push(marker(k.ilustracja));
   return { properties: { page: PAGE }, ...runningHead(k.zywa_pagina || `${surname(k.autor)} · ${k.tytul_pl}`), children: kids };
@@ -293,6 +293,29 @@ function chapterOpener(nr, ch, withIllustration) {
   if (img) kids.push(...illustration(img, 560));
   else if (withIllustration) kids.push(marker(ch.il));
   return { properties: { page: PAGE }, ...blankHead(), children: kids };
+}
+
+// --- dodatki ---------------------------------------------------------------
+const EXTRA = path.join(ROOT, "dodatki");
+const ANNEX = path.join(EXTRA, "aneks");
+const mdTitle = (file) => (read(file).match(/^# (.*)$/m) || [, path.basename(file)])[1];
+const mdSection = (file) => ({ properties: { page: PAGE }, ...runningHead(mdTitle(file)), children: [heading(mdTitle(file), 1), ...markdown(file, true)] });
+// Aneks: dodatki/aneks/NN-*/ (karta.md, wstep.md, tekst.txt, przypisy.md, zrodlo.md); wstęp całości: 00-wstep.md
+const annexTexts = exists(ANNEX) ? fs.readdirSync(ANNEX).filter((d) => /^\d\d-/.test(d) && exists(path.join(ANNEX, d, "karta.md"))).sort()
+  .map((d) => { const D = (f) => path.join(ANNEX, d, f); return { D, k: kv(D("karta.md")), txt: stanzas(D("tekst.txt")) }; }) : [];
+const notes = (file, k) => pipeRows(file).map(([w, t]) => new Paragraph({ children: [new TextRun({ text: /^(\d|[IVX]+\.\d)/.test(w) ? `${isProse(k) ? "akap." : "w."} ${w}. ` : `${w[0].toUpperCase() + w.slice(1)}. `, bold: true, size: 20 }), ...runs(t, { size: 20 })], spacing: { after: 80 }, alignment: AlignmentType.JUSTIFIED }));
+function annexText({ D, k, txt }) {
+  const n = isProse(k) ? proseCount(txt) : verseCount(txt);
+  return { properties: { page: PAGE }, ...runningHead(k.zywa_pagina), children: [
+    center(k.autor, { smallCaps: true, size: 24, after: 160 }),
+    new Paragraph({ heading: HeadingLevel.HEADING_1, alignment: AlignmentType.CENTER, children: [new TextRun({ text: k.tytul, font: TITLE })], spacing: { after: 60 } }),
+    center(`przełożył ${k.tlumacz}${k.lata ? ` (${k.lata})` : ""}`, { italics: true, size: 24, after: 80 }),
+    center(`${k.rok} · ${isProse(k) ? `proza, ${n} ${plural(n, "akapit", "akapity", "akapitów")}` : `${n} ${plural(n, "wers", "wersy", "wersów")}`} · por. nr ${k.utwor}`, { size: 20, color: MUTED, after: 360 }),
+    ...markdown(D("wstep.md")),
+    heading("Tekst"), body({ k }, txt, 0),
+    ...(exists(D("przypisy.md")) ? [heading("Przypisy"), ...notes(D("przypisy.md"), k)] : []),
+    new Paragraph({ spacing: { before: 200 }, children: [new TextRun({ text: "Źródło: ", bold: true, size: 20 }), ...runs(k.zrodlo, { size: 20 })] }),
+  ] };
 }
 
 const partOpener = (label, title, sub) => ({ properties: { page: PAGE }, ...blankHead(), children: [
@@ -371,12 +394,17 @@ if (exists(intro)) for (const f of fs.readdirSync(intro).filter((f) => /^\d\d-.*
   sections.push({ properties: { page: PAGE }, ...runningHead(title), children: [heading(title, 1), ...markdown(file, true)] });
 }
 part(polishPoem, true);
+if (annexTexts.length) sections.push(mdSection(path.join(ANNEX, "00-wstep.md")), ...annexTexts.map(annexText));
+const authors = path.join(EXTRA, "noty-o-autorach.md");
+if (exists(authors)) sections.push(mdSection(authors));
 sections.push(partOpener("Część druga", "The Original Poems", "teksty oryginalne w tej samej kolejności i numeracji"));
 part(englishPoem, false);
 sections.push(dictionary(units));
 
 const back = [heading("Źródła tekstów", 1)];
 for (const u of units) if (exists(u.D("zrodlo.md"))) back.push(heading(`${u.k.nr}. ${u.k.autor}, ${u.k.tytul_en}`, 2), ...markdown(u.D("zrodlo.md"), true));
+if (annexTexts.length) back.push(heading("Aneks „Polska recepcja”", 2));
+for (const { D } of annexTexts) back.push(heading(mdTitle(D("zrodlo.md")).replace(/^Źródło: /, ""), 3), ...markdown(D("zrodlo.md"), true));
 const ilRows = Object.entries(imgMeta);
 if (ilRows.length) {
   back.push(heading("Źródła ilustracji", 1));

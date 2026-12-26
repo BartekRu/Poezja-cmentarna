@@ -1,0 +1,7 @@
+Franciszek Ksawery Dmochowski, dawny pijar, autor „Sztuki rymotwórczej” (1788) i tłumacz „Iliady”, był sekretarzem Hugona Kołłątaja i uczestnikiem powstania 1794 roku. Po klęsce mieszkał we Francji, skąd wrócił w 1799 roku. „Noc pierwsza” to praca emigranta: dedykację dla Ignacego Krasickiego podpisał w Paryżu 15 listopada 1798 roku. Younga tłumaczył już wcześniej. W 1785 roku wydał „Sąd ostateczny” i na karcie tytułowej otwarcie przyznał, że przekłada wierszem z francuskiej prozy Le Tourneura.
+
+**Forma.** Biały wiersz Younga zamienił się w parzyście rymowany trzynastozgłoskowiec, miarę polskiej epiki. Wersów jest 486, w oryginale 460. Tytuł „Nędze stanu ludzkiego” pochodzi zapewne z wersji francuskiej **[do weryfikacji]**. U Younga Noc I mówi „o życiu, śmierci i nieśmiertelności”.
+
+**Co zostało z Younga.** Zostały wielkie obrazy: Noc na hebanowym tronie, bicie zegara, trzy strzały Śmierci, przegląd ludzkich nieszczęść, skowronek o świcie. Zniknął natomiast Lorenzo, światowy młodzieniec, którego Young upomina po imieniu. Napomnienia trafiają do bezimiennego „przyjaciela”. Rwana, pełna nagłych zwrotów składnia ułożyła się w zaokrąglone dwuwiersze. Young brzmi tu jak poeta polskiego klasycyzmu **[interpretacja]**.
+
+**Powodzenie.** Krasicki przytoczył krótki fragment „Nocy pierwszej” w rozprawie o poetach drukowanej w piśmie „Co Tydzień” (1798–1799). Tekst wznawiano w 1803, 1805, 1819 i 1825 roku razem z „Sądem ostatecznym”, a w 1826 roku wszedł do pism zebranych tłumacza.

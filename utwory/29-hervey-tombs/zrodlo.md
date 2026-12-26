@@ -15,7 +15,7 @@
 ## Przekład
 - Przekład własny Claude'a (2026-10-21), akapit w akapit, z zachowaniem kursywy oryginału. Cytaty wierszem przełożone prozą wierszowaną, bez rymu.
 - Cytaty biblijne przełożone z angielskiego (King James Version), nie z polskich Biblii; miejsca w `przypisy.md`.
-- Cytat z Younga (akap. 95) według naszego przekładu nr 8 (Noc I, w. 59).
+- Cytat z Younga (akap. 95) według naszego przekładu nr 8 (Noc I, w. 58).
 
 ## Research (wstęp, przypisy)
 - Biografia: Wikipedia, „James Hervey”; A. Chalmers, *General Biographical Dictionary*, „Hervey, James” (fromoldbooks.org): Dummer, Stoke Abbey i Bideford 1738–1743, Kilkhampton, dochód ok. 700 funtów na ubogich, śmierć 25 XII 1758.

@@ -64,21 +64,21 @@ Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, pu
 
 | Zad. | Element | Miejsce w tomie | Plik | Stan |
 |---|---|---|---|---|
-| A | Aneks „Polska recepcja” | cz. I, po rozdz. IX | `dodatki/aneks/` | ~ skany znalezione w Polonie; czeka na decyzje Tomka (transkrypcja, Rydzewski, przypisy) |
-| B | Noty o autorach (28) | cz. I, po aneksie | `dodatki/noty-o-autorach.md` | – |
+| A | Aneks „Polska recepcja” | cz. I, po rozdz. IX | `dodatki/aneks/` | K (3 teksty, wstępy, przypisy, przegląd przekładów) |
+| B | Noty o autorach (28) | cz. I, po aneksie | `dodatki/noty-o-autorach.md` | K |
 | C | Indeks pierwszych wersów (EN, PL) | koniec tomu | generowany przez build | – |
 | D | Wstęp ogólny | początek cz. I | `wprowadzenie/02-wstep.md` | ~ szkic do rozbudowy (2000–3000 słów) |
 | E | Od tłumacza | początek cz. I | `wprowadzenie/01-od-tlumacza.md` | ~ szkic do uzgodnienia z praktyką (500–800 słów) |
 | F | Bibliografia opracowań | koniec tomu | do ustalenia | – (źródła tekstów i ilustracji składa build) |
 | G | Tytuł i kolofon | strona tytułowa, koniec tomu | `dodatki/kolofon.md` | – (propozycje dla Tomka) |
-| H | Build (docx, epub) i README | – | `build/`, `README.md` | – |
+| H | Build (docx, epub) i README | – | `build/`, `README.md` | ~ aneks i noty wchodzą do obu plików; zostają indeks, bibliografia, kolofon |
 
-**Ustalenia wstępne do A i B (2026-12-26):**
-- Niemcewicz: *Pisma rozmaite współczesnych wierszem i prozą*, t. 2 (= *Juliana Niemcewicza pism różnych wierszem i prozą* t. 1), Warszawa 1803, egz. BN: https://polona.pl/item-view/c261dc40-94b6-43f7-9e12-beb46a282d8f?page=558 (początek Elegii na s. 537 = skan 559; sprawdzone na skanie). Sygnatura **[do weryfikacji]**.
-- Dmochowski, „Noc pierwsza”: w tomie *Sąd ostateczny, poema Edwarda Junga Anglika, z przydaniem pierwszey iego Nocy i kilku ułomków Miltona*, 1805, egz. BN: https://polona.pl/item-view/02f94513-0e08-428d-b921-69cce4268bf8 . Druki z 1798 i 1803 roku podaje wydanie UwB 2016; egzemplarzy jeszcze nie znaleziono **[do sprawdzenia]**.
-- Rydzewski: *Nocy Younga*, t. II, 1787, egz. BN: https://polona.pl/preview/904ecc9e-8fb2-4e34-8e36-c1d29bdfa1a3 ; t. I w Dolnośląskiej Bibliotece Cyfrowej (sygn. XVIII-10.516_1), strona odrzuca przeglądarkę Claude'a.
-- **Do poprawy:** Rydzewski miał na imię Fortunat (katalog DBC, wydanie UwB), a wstęp ogólny i wstęp do nr 8 podają „Franciszek”.
-- Autorów w kartach jest 28, nie 29: Thomas Warton występuje w dwóch zapisach.
+**Otwarte po A i B (2026-12-26):**
+- Rydzewski: daty życia; słowo „dzieńka” (akap. 5); egzemplarz wyd. 1785.
+- Dmochowski: egzemplarz pierwodruku Nocy I (1798); francuskie źródło tytułu „Nędze stanu ludzkiego”.
+- Vigny, „Czatterton” (Kijów 1857): opis bibliograficzny.
+- Parnell: czy „Night-Piece” łączy się ze śmiercią żony (1711).
+- Daty życia sprawdzone i poprawione w kartach: Bourne 1694, Tickell 1685, Mallet 1701/1702?, Blair zm. 1746.
 
 ## Otwarte sprawy
 - Poz. 4: porównać tekst z wydaniem XVIII-wiecznym (Works 1736 / Twickenham); ustalić pierwodruk.
@@ -87,10 +87,10 @@ Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, pu
 - Poz. 3: tożsamość „Salisbury” (w. 19) do potwierdzenia.
 - Poz. 1: polskie przekłady sprawdzone tylko wyszukiwarką; Polona/NUKAT/Barańczak do sprawdzenia. Ilustracja: akwarele Blake'a do „Il Penseroso”, do weryfikacji.
 - Poz. 7: polskie przekłady „Zadiga” (rozdz. „Pustelnik”) do sprawdzenia; ilustracja – drzeworyty Bewicków (1795), sprawdzić skany.
-- Poz. 8: tekst wg ECPA (wyd. 1859) – porównać z pierwodrukiem 1742–1745; fragment Nocy III porównać ponownie z ECPA; Filander = Henry Temple?; daty ślubu i śmierci Narcyzy; źródło cytatu w w. 370; Seneka *Ep.* 13,16 (w. 400); egzemplarz Dmochowskiego (1798) w Polonie do aneksu; skany rycin Blake'a (1797).
-- Poz. 9: lekcje sporne w. 76, 603, 711 (zob. `zrodlo.md`); data śmierci Blaira (1746 czy 1747); polskie przekłady (Polona, FBC); numery wersów: Seneka, *Fenicjanki* (w. 394), Pindar (w. 475); ilustracja – skany rycin Schiavonettiego/Blake'a (1808).
+- Poz. 8: tekst wg ECPA (wyd. 1859) – porównać z pierwodrukiem 1742–1745; fragment Nocy III porównać ponownie z ECPA; Filander = Henry Temple?; daty ślubu i śmierci Narcyzy; źródło cytatu w w. 370; Seneka *Ep.* 13,16 (w. 400); skany rycin Blake'a (1797).
+- Poz. 9: lekcje sporne w. 76, 603, 711 (zob. `zrodlo.md`); polskie przekłady (Polona, FBC); numery wersów: Seneka, *Fenicjanki* (w. 394), Pindar (w. 475); ilustracja – skany rycin Schiavonettiego/Blake'a (1808).
 - Poz. 10–12: porównać z pierwodrukami (1747, 1753); polskie przekłady (Polona, Barańczak); West – syn lorda kanclerza Irlandii?; Petrarka 310 jako paralela sonetu; dokładne brzmienie ocen Johnsona; „pierwszy angielski wiersz Graya w druku” (Eton 1747).
-- Poz. 13: w. 35 *Await/Awaits* sprawdzić w skanie wyd. 1768; numery sonetów Petrarki (przypisy do w. 92, 127); w których wydaniach 1751–1753 drukowano strofę o rudziku; egzemplarz Niemcewicza (1803) w Polonie do aneksu; inne polskie przekłady (Polona, Barańczak); motto – Browne po raz 2. (alternatywa: Marek Aureliusz VI 24); „Te Deum” w w. 40 dla rymu – do akceptacji.
+- Poz. 13: w. 35 *Await/Awaits* sprawdzić w skanie wyd. 1768; numery sonetów Petrarki (przypisy do w. 92, 127); w których wydaniach 1751–1753 drukowano strofę o rudziku; inne polskie przekłady (Polona, Barańczak); motto – Browne po raz 2. (alternatywa: Marek Aureliusz VI 24); „Te Deum” w w. 40 dla rymu – do akceptacji.
 - Poz. 14–15: porównać z wyd. autorskim *Poems on Several Occasions* (1762); pierwodruk ody (antologia „Poems by Eminent Ladies”?); tytuł „A Night-Piece” w wyd. 1762; treść „Ramblera” nr 44; rok przekładu Algarottiego; Litania BCP (nr 15, w. 45).
 - Poz. 16: czy Warton poprawiał tekst po 1763 (*Poems* 1777); anonimowość pierwodruku 1747; scena z Jaffeirem (w. 220); źródło obrazu Persepolis.
 - Poz. 17: w. 6 *in/on* – sprawdzić w wyd. Dodsleya 1748; „Pani Wieczoru” jako polski odpowiednik *Eve* – do akceptacji.

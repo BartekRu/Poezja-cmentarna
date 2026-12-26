@@ -1,6 +1,6 @@
 nr: 16
 rozdzial: IV
-autor: Thomas Warton (młodszy)
+autor: Thomas Warton
 lata: 1728–1790
 tytul_pl: Rozkosze melancholii
 tytul_en: The Pleasures of Melancholy

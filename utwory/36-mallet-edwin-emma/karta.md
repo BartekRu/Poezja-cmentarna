@@ -1,7 +1,7 @@
 nr: 36
 rozdzial: VIII
 autor: David Mallet
-lata: ok. 1705–1765
+lata: 1701/1702?–1765
 tytul_pl: Edwin i Emma
 tytul_en: Edwin and Emma
 rok: wyd. 1760 (Birmingham: J. Baskerville dla A. Millara); tekst według zbioru G. Pearcha (1770)

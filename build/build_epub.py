@@ -356,6 +356,36 @@ def main():
                 last = nr
             H.append(render(u))
 
+    def notes(p, k):
+        o = ['<h4>Przypisy</h4><div class="przyp">']
+        for row in pipe_rows(p):
+            w, t = row[0], "|".join(row[1:])
+            label = f"{'akap.' if is_prose(k) else 'w.'} {w}." if re.match(r"^(\d|[IVX]+\.\d)", w) else f"{w[:1].upper() + w[1:]}."
+            o.append(f"<p><strong>{inline(label)}</strong> {inline(t)}</p>")
+        o.append("</div>")
+        return "\n".join(o)
+
+    def md_title(p):
+        return re.search(r"^# (.*)$", read(p), re.M).group(1)
+
+    # Aneks „Polska recepcja”: dodatki/aneks/00-wstep.md i katalogi NN-*/
+    annex = os.path.join(ROOT, "dodatki", "aneks")
+    annex_dirs = [os.path.dirname(p) for p in sorted(glob.glob(os.path.join(annex, "[0-9][0-9]-*", "karta.md")))]
+
+    def annex_text(D):
+        k, txt = kv(os.path.join(D, "karta.md")), stanzas(os.path.join(D, "tekst.txt"))
+        n = prose_count(txt) if is_prose(k) else verse_count(txt)
+        ile = f'proza, {n} {plural(n, "akapit", "akapity", "akapitów")}' if is_prose(k) else f'{n} {plural(n, "wers", "wersy", "wersów")}'
+        lata = f' ({k["lata"]})' if k.get("lata") else ""
+        return "\n".join([
+            f'<h3>{inline(k["tytul"])}</h3>', '<div class="karta">',
+            f'<div class="autor">{inline(k["autor"])}</div>', f'<div class="en">przełożył {inline(k["tlumacz"])}{lata}</div>',
+            f'<div class="info">{inline(k["rok"])} · {ile} · por. nr {k["utwor"]}</div></div>',
+            markdown(os.path.join(D, "wstep.md"), hlevel=5), "<h4>Tekst</h4>",
+            prose(txt) if is_prose(k) else verse(txt),
+            notes(os.path.join(D, "przypisy.md"), k) if exists(os.path.join(D, "przypisy.md")) else "",
+            f'<div class="zr"><p><strong>Źródło:</strong> {inline(k["zrodlo"])}</p></div>'])
+
     def polish(u):
         k, D = u["k"], u["D"]
         o = [f'<h3>{k["nr"]}. {inline(k["tytul_pl"])}</h3>', '<div class="karta">',
@@ -381,12 +411,7 @@ def main():
         if f:
             o.append(figure(f, tmp))
         if exists(os.path.join(D, "przypisy.md")):
-            o.append('<h4>Przypisy</h4><div class="przyp">')
-            for row in pipe_rows(os.path.join(D, "przypisy.md")):
-                w, t = row[0], "|".join(row[1:])
-                label = f"{'akap.' if is_prose(k) else 'w.'} {w}." if re.match(r"^(\d|[IVX]+\.\d)", w) else f"{w[:1].upper() + w[1:]}."
-                o.append(f"<p><strong>{inline(label)}</strong> {inline(t)}</p>")
-            o.append("</div>")
+            o.append(notes(os.path.join(D, "przypisy.md"), k))
         return "\n".join(o)
 
     def english(u):
@@ -396,6 +421,16 @@ def main():
                           f'<div class="info">przekład w części pierwszej: „{inline(k["tytul_pl"])}”</div></div>', prose(u["en"]) if is_prose(k) else verse(u["en"])])
 
     part("Część pierwsza. Przekład i komentarz", "karta utworu · motto · wstęp · przekład · przypisy", polish)
+    if annex_dirs:
+        p = os.path.join(annex, "00-wstep.md")
+        H.append(f"<h1>{inline(md_title(p))}</h1>")
+        H.append(markdown(p, skip_h1=True, hlevel=4))
+        H.extend(annex_text(D) for D in annex_dirs)
+    p = os.path.join(ROOT, "dodatki", "noty-o-autorach.md")
+    if exists(p):
+        H.append(f"<h1>{inline(md_title(p))}</h1>")
+        H.append(markdown(p, skip_h1=True, hlevel=4))
+
     part("Część druga. The Original Poems", "teksty oryginalne w tej samej kolejności i numeracji", english)
 
     # Słownik
@@ -431,6 +466,10 @@ def main():
         if exists(p):
             H.append(f'<h5>{u["k"]["nr"]}. {inline(u["k"]["autor"])}, <em>{inline(u["k"]["tytul_en"])}</em></h5>')
             H.append(markdown(p, skip_h1=True, hlevel=6))
+    for D in annex_dirs:
+        p = os.path.join(D, "zrodlo.md")
+        H.append(f'<h5>Aneks. {inline(md_title(p).replace("Źródło: ", ""))}</h5>')
+        H.append(markdown(p, skip_h1=True, hlevel=6))
     H.append("</div>")
     if img_meta:
         H.append('<h1>Źródła ilustracji</h1><div class="zr">')

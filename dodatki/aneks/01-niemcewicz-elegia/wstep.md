@@ -1,0 +1,7 @@
+Pełny tytuł w druku brzmi: „Elegia pisana na Cmentarzu wiejskim przez P. Grey po Angielsku, naśladowana ojczystym językiem”. Ukazała się w 1803 roku w Warszawie, w serii „Wybór pisarzów polskich” Tadeusza Mostowskiego, w pierwszym tomie zebranych pism Niemcewicza. Kiedy powstała, nie wiadomo. Niemcewicz przekładał z angielskiego już w więzieniu w Petersburgu, gdzie trafił po klęsce powstania kościuszkowskiego (1794–1796). Potem kilka lat spędził w Ameryce, a w 1802 roku przyjechał do Warszawy, wtedy pod pruskim panowaniem.
+
+**Forma.** Gray pisał pentametrem jambicznym o rymach abab. Niemcewicz zachowuje strofę i układ rymów, ale wers wydłuża do trzynastu zgłosek. Ma 31 strof zamiast 32: strofy 22 i 23 oryginału (w. 85–92) połączył w jedną.
+
+**Spolszczenie.** Najsłynniejsza zmiana jest w strofie 15. U Graya na wiejskim cmentarzu mógłby leżeć nieznany Hampden, Milton albo Cromwell, „niewinny krwi swego kraju”. U Niemcewicza są to Rejtan, Kopernik i Żółkiewski. Zmienia się przy tym sens. Gray mówi, że nędza odebrała wieśniakom sławę, ale oszczędziła im też zbrodni. Niemcewicz wymienia samych bohaterów, a w miejscu Cromwella stoi hetman, który „mężnie za kraj swój umierał”. W 1803 roku, osiem lat po trzecim rozbiorze, strofa o Rejtanie i najeźdźcy musiała brzmieć politycznie **[interpretacja]**.
+
+**Recepcja.** Piotr Śniedziewski ocenia przekład jako niezbyt wierny, ale to jemu Elegia zawdzięcza polską popularność. Powoływał się na niego jeszcze podręcznik J. K. Ordyńca *Zasady poezji i wymowy* (1827).

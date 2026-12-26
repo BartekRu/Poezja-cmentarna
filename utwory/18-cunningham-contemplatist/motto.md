@@ -1,6 +1,6 @@
 oryginal: Nox erat — / cum tacet omnis ager, pecudes pictaeque volucres
 przeklad: Była noc — / gdy milkną wszystkie pola, stada i barwne ptaki
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Wergiliusz
 zrodlo: Eneida (Aeneis) IV 522 i 525; motto wydania z 1766 roku
 

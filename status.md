@@ -1,6 +1,6 @@
 # Status prac
 
-Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Prolog) oraz poz. 7 i 8 gotowe do korekty. Poz. 9 Blair, „Grób” (767 w.) oraz poz. 10–13 (Gray) gotowe do korekty; rozdział III kompletny. Rozdz. IV: poz. 14–15 (Carter) gotowe do korekty; poz. 16–19 (Warton, Collins, Cunningham, Beattie) gotowe do korekty; rozdział IV kompletny. Rozdz. V: poz. 20 (Pope), 21 (Thomson, fragmenty 145 w.), 22 (Grainger, 256 w.), 23 (J. Warton, 210 w.) i 24 (Beattie, 48 w.) gotowe do korekty; rozdział V kompletny. Rozdz. VI: poz. 25 (Dyer, 546 w.), 26 (Cunningham, 144 w.), 27 (Keate, 200 w.) i 28 (T. Warton, 92 w.) gotowe do korekty; rozdział VI kompletny. Rozdz. VII: poz. 29 (Hervey, proza, fragment „Krypta”, akap. 1–4 i 86–103) gotowa do korekty; build obsługuje prozę (`forma: proza` w karcie); poz. 30 (Bourne?, 16 w.), 31 (Blamire, 84 w.), 32 (Mason, 104 w.), 33 i 34 (Ch. Smith, sonety XLIV i XLIX, tekst wyd. 1797) gotowe do korekty; rozdział VII kompletny. Rozdz. VIII: poz. 35 i 36 (Mallet, „William and Margaret”, 68 w.; „Edwin and Emma”, 96 w.), 37 (Tickell, „Colin and Lucy”, 72 w.), 38 (Percy, „The Friar of Orders Gray”, 108 w.) i 39 (Chatterton, „Mynstrelles Songe”, 60 w.) gotowe do korekty; rozdział VIII kompletny. Rozdz. IX: poz. 40 (T. Warton, „The Suicide”, 102 w.), 41 (Mason i Gray, epitafium, 16 w.), 42 (Cowper, „On the Receipt of My Mother's Picture”, 121 w.) i 43 (Cowper, „The Castaway”, 66 w.) gotowe do korekty; rozdział IX kompletny. **Wszystkie 43 utwory mają pełne opracowanie (wstęp, przekład, motto, przypisy, słownik); czekają na korektę Tomka.** W toku: faza 3, tabela niżej (uzupełnienie wstępu ogólnego, noty o autorach, aneks „Polska recepcja”, indeks pierwszych wersów, źródła). Oryginały poz. 14–43 w repo (surowe, z paczki Tomka; „~” = korekta słowo w słowo przy przekładzie). Liczby wersów 14–43 sprawdzone (zob. `zrodlo.md`). Ilustracje: zasady, lista miejsc i ocena jakości w `ilustracje/README.md` i `ilustracje/zrodla.md`; wgrane rozdz. I–III i nr 1–10 (za małe: nr 5, 6, 10).
+Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Prolog) oraz poz. 7 i 8 gotowe do korekty. Poz. 9 Blair, „Grób” (767 w.) oraz poz. 10–13 (Gray) gotowe do korekty; rozdział III kompletny. Rozdz. IV: poz. 14–15 (Carter) gotowe do korekty; poz. 16–19 (Warton, Collins, Cunningham, Beattie) gotowe do korekty; rozdział IV kompletny. Rozdz. V: poz. 20 (Pope), 21 (Thomson, fragmenty 145 w.), 22 (Grainger, 256 w.), 23 (J. Warton, 210 w.) i 24 (Beattie, 48 w.) gotowe do korekty; rozdział V kompletny. Rozdz. VI: poz. 25 (Dyer, 546 w.), 26 (Cunningham, 144 w.), 27 (Keate, 200 w.) i 28 (T. Warton, 92 w.) gotowe do korekty; rozdział VI kompletny. Rozdz. VII: poz. 29 (Hervey, proza, fragment „Krypta”, akap. 1–4 i 86–103) gotowa do korekty; build obsługuje prozę (`forma: proza` w karcie); poz. 30 (Bourne?, 16 w.), 31 (Blamire, 84 w.), 32 (Mason, 104 w.), 33 i 34 (Ch. Smith, sonety XLIV i XLIX, tekst wyd. 1797) gotowe do korekty; rozdział VII kompletny. Rozdz. VIII: poz. 35 i 36 (Mallet, „William and Margaret”, 68 w.; „Edwin and Emma”, 96 w.), 37 (Tickell, „Colin and Lucy”, 72 w.), 38 (Percy, „The Friar of Orders Gray”, 108 w.) i 39 (Chatterton, „Mynstrelles Songe”, 60 w.) gotowe do korekty; rozdział VIII kompletny. Rozdz. IX: poz. 40 (T. Warton, „The Suicide”, 102 w.), 41 (Mason i Gray, epitafium, 16 w.), 42 (Cowper, „On the Receipt of My Mother's Picture”, 121 w.) i 43 (Cowper, „The Castaway”, 66 w.) gotowe do korekty; rozdział IX kompletny. **Wszystkie 43 utwory mają pełne opracowanie (wstęp, przekład, motto, przypisy, słownik); czekają na korektę Tomka.** Faza 3 (tabela niżej): gotowe wszystko poza wyborem tytułu i kolofonu. Oryginały poz. 14–43 w repo (surowe, z paczki Tomka; „~” = korekta słowo w słowo przy przekładzie). Liczby wersów 14–43 sprawdzone (zob. `zrodlo.md`). Ilustracje: zasady, lista miejsc i ocena jakości w `ilustracje/README.md` i `ilustracje/zrodla.md`; wgrane rozdz. I–III i nr 1–10 (za małe: nr 5, 6, 10).
 
 **Legenda:** ✓ zrobione · ~ częściowo / do weryfikacji · – nie zaczęte · K = czeka na korektę Tomka
 
@@ -67,10 +67,10 @@ Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, pu
 | A | Aneks „Polska recepcja” | cz. I, po rozdz. IX | `dodatki/aneks/` | K (3 teksty, wstępy, przypisy, przegląd przekładów) |
 | B | Noty o autorach (28) | cz. I, po aneksie | `dodatki/noty-o-autorach.md` | K |
 | C | Indeks pierwszych wersów (EN, PL) | koniec tomu | generowany przez build | K (części wewnętrzne i proza: propozycja do akceptacji) |
-| D | Wstęp ogólny | początek cz. I | `wprowadzenie/02-wstep.md` | ~ szkic do rozbudowy (2000–3000 słów) |
-| E | Od tłumacza | początek cz. I | `wprowadzenie/01-od-tlumacza.md` | ~ szkic do uzgodnienia z praktyką (500–800 słów) |
-| F | Bibliografia opracowań | koniec tomu | do ustalenia | – (źródła tekstów i ilustracji składa build) |
-| G | Tytuł i kolofon | strona tytułowa, koniec tomu | `dodatki/kolofon.md` | – (propozycje dla Tomka) |
+| D | Wstęp ogólny | początek cz. I | `wprowadzenie/02-wstep.md` | K (ok. 2000 słów) |
+| E | Od tłumacza | początek cz. I | `wprowadzenie/01-od-tlumacza.md` | K (ok. 530 słów) |
+| F | Bibliografia opracowań | koniec tomu, po źródłach | `dodatki/bibliografia.md` | K |
+| G | Tytuł i kolofon | strona tytułowa, koniec tomu | `dodatki/propozycje-tytul-kolofon.md` → `dodatki/kolofon.md` | czeka na wybór Tomka |
 | H | Build (docx, epub) i README | – | `build/`, `README.md` | ✓ aneks, noty, indeks; bibliografia i kolofon wejdą same, gdy powstaną pliki |
 
 **Otwarte po A i B (2026-12-26):**
@@ -79,6 +79,11 @@ Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, pu
 - Vigny, „Czatterton” (Kijów 1857): opis bibliograficzny.
 - Parnell: czy „Night-Piece” łączy się ze śmiercią żony (1711).
 - Daty życia sprawdzone i poprawione w kartach: Bourne 1694, Tickell 1685, Mallet 1701/1702?, Blair zm. 1746.
+
+**Otwarte po D–G:**
+- Miara: kontrola automatyczna (przybliżona) pokazuje wersy nierówne w nr 25 (ok. 50, głównie 12 zgłosek zamiast 11, np. w. 24, 36) i w drugiej części nr 22 (ok. 25, np. w. 196–199). Do wygładzenia przy korekcie, jeśli Tomek zechce.
+- Nr 22, w. 1–64: czy w kolofonie wymienić szkic ChatGPT (wersje B i C to robią).
+- Motta: dopisek „przekł. własny” ujednolicony do „przekł. roboczy”.
 
 ## Otwarte sprawy
 - Poz. 4: porównać tekst z wydaniem XVIII-wiecznym (Works 1736 / Twickenham); ustalić pierwodruk.
@@ -120,7 +125,6 @@ Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, pu
 - Poz. 42: źródło w. 97 (Garth, „The Dispensary”?); inne warianty wydań po 1798; data urodzin brata Johna (7 czy ok. 10 XI 1737); plik ryciny Blake'a (1803) w domenie publicznej; polskie przekłady (Polona).
 - Poz. 43: porównanie z rękopisem (Ryskamp 1963); data lektury wiersza przez Wordswortha; brzmienie relacji z wyprawy Ansona (1748) o marynarzu z „Centuriona”, z wydania z epoki; tablice z wyd. 1748 do ilustracji; polskie przekłady (Polona).
 - Poz. 14–43: uwagi i decyzje do podjęcia w `zrodlo.md` każdego utworu. Najważniejsze: przypis o wątpliwym autorstwie Bourne'a (30); redakcja tekstu Cunninghama (18; 26 – wybrano 1766), Wartona (16, 40; 28 – wybrano 1791), Collinsa (17), Pope'a (20).
-- Wstęp ogólny: po przekładach uzupełnić odwołania do konkretnych utworów.
 
 ### Poz. 6
 - Research „~”: brak weryfikacji opinii Johnsona i Dobrée w źródle pierwotnym, zwyczaju obwiązywania grobów łozą i szczegółów pogrzebów (oznaczone w plikach).

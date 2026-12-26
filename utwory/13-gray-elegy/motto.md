@@ -1,6 +1,6 @@
 oryginal: Who knows whether the best of men be known? or whether there be not more remarkable persons forgot, then any that stand remembred in the known account of time?
 przeklad: Któż wie, czy najlepsi z ludzi są znani? Albo czy nie więcej jest zapomnianych ludzi wybitnych niż tych, których pamięta znana rachuba czasu?
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Thomas Browne
 zrodlo: Hydriotaphia, czyli Pogrzeb w urnach (Hydriotaphia, Urne-Buriall, 1658), rozdz. 5
 

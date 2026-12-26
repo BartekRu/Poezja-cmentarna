@@ -1,6 +1,6 @@
 oryginal: Tempus edax rerum, tuque, invidiosa vetustas, / omnia destruitis vitiataque dentibus aevi / paulatim lenta consumitis omnia morte.
 przeklad: Czasie, pożeraczu rzeczy, i ty, zawistna dawności, / wszystko niszczycie i, nadgryzione zębem wieków, / z wolna trawicie wszystko powolną śmiercią.
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Owidiusz
 zrodlo: Metamorfozy XV 234–236 (mowa Pitagorasa)
 

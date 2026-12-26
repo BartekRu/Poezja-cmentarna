@@ -1,6 +1,6 @@
 oryginal: But man is a Noble Animal, splendid in ashes, and pompous in the grave, solemnizing Nativities and Deaths with equall lustre…
 przeklad: Lecz człowiek jest szlachetnym zwierzęciem, wspaniałym w popiołach i okazałym w grobie, z równym blaskiem święcącym narodziny i śmierci…
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Thomas Browne
 zrodlo: Hydriotaphia, czyli Pogrzeb w urnach (Hydriotaphia, Urne-Buriall, 1658), rozdz. 5
 

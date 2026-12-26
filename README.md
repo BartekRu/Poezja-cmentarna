@@ -26,6 +26,7 @@ dodatki/        elementy całego tomu
                 z plikami karta.md (`utwor` = numer oryginału w tomie, `zrodlo` = krótki opis pod tekstem),
                 wstep.md, tekst.txt (jak pl.txt), przypisy.md, zrodlo.md
   noty-o-autorach.md  noty: `## Nazwisko, Imię (lata)`, akapit, wiersz z numerami utworów
+  propozycje-tytul-kolofon.md  warianty do wyboru (nie wchodzi do buildu)
   bibliografia.md, kolofon.md  jeśli są w repo, build dołącza je na końcu tomu (po źródłach)
 rozdzialy.md    rozdziały: `nr | tytuł | ilustracja otwierająca`
 glosariusz.md   stałe odpowiedniki EN → PL

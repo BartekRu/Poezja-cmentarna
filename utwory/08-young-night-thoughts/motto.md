@@ -1,6 +1,6 @@
 oryginal: Abwärts wend ich mich zu der heiligen, unaussprechlichen, geheimnisvollen Nacht.
 przeklad: Zwracam się w dół, ku świętej, niewypowiedzianej, tajemniczej Nocy.
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Novalis
 zrodlo: Hymny do Nocy (Hymnen an die Nacht, 1800), hymn 1
 

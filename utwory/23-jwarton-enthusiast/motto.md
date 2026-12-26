@@ -1,6 +1,6 @@
 oryginal: …ut mihi devio / rupes et vacuum nemus / mirari libet!
 przeklad: …jakże mi, zbłąkanemu z drogi, / miło podziwiać skały i pusty gaj!
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Horacy
 zrodlo: Pieśni III 25, w. 12–14 (w brzmieniu z karty tytułowej pierwodruku „Entuzjasty”, 1744)
 

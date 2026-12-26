@@ -22,7 +22,7 @@
 - Wikipedia (en), „Elegy Written in a Country Churchyard” (data 15 II 1751, „Magazine of Magazines”, strofa heroiczna, tradycja o Wolfe'ie, liczba przekładów): https://en.wikipedia.org/wiki/Elegy_Written_in_a_Country_Churchyard
 - W. J. Rolfe (red.), *Select Poems of Thomas Gray*, New York 1876, Project Gutenberg nr 30357 (strofy z rękopisu po w. 72, Katon/Cyceron/Cezar w w. 57–60, strofa o rudziku, cena sześć pensów, Stoke Poges, relacja lorda Mahona o Wolfe'ie): https://gutenberg.org/cache/epub/30357/pg30357-images.html
 - S. Johnson, *Lives of the Poets*, „Gray” (1781), wyd. G. B. Hill, Oxford 1905, transkr. J. Lynch (ocena Elegii, strofy od „Yet even these bones”): https://jacklynch.net/Texts/gray.html
-- P. Śniedziewski, „U źródeł romantycznej elegii. *Elegia napisana na cmentarzu wiejskim* Thomasa Graya”, *Poznańskie Studia Polonistyczne. Seria Literacka* 18 (38) **[do weryfikacji: rok, strony]** (recepcja Niemcewicza, spór o „ty” z w. 93): https://pressto.amu.edu.pl/index.php/pspsl/article/download/2307/2294/4297
+- P. Śniedziewski, „U źródeł romantycznej elegii. *Elegia napisana na cmentarzu wiejskim* Thomasa Graya”, *Poznańskie Studia Polonistyczne. Seria Literacka* 18 (38), 2011, s. 83–102 (recepcja Niemcewicza, spór o „ty” z w. 93): https://pressto.amu.edu.pl/index.php/pspsl/article/download/2307/2294/4297
 
 ## Motto
 - Thomas Browne, *Hydriotaphia, Urne-Buriall* (1658), rozdz. 5, wyd. J. Eason: https://penelope.uchicago.edu/hydrionoframes/hydrio5.html

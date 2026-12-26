@@ -1,6 +1,6 @@
 oryginal: Whosoever is delighted in solitude is either a wild beast or a god.
 przeklad: Kto w samotności znajduje upodobanie, ten jest albo dzikim zwierzęciem, albo bogiem.
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Francis Bacon
 zrodlo: Eseje (wyd. 1625), XXVII „O przyjaźni”, zdanie pierwsze
 

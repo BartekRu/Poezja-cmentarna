@@ -1,6 +1,6 @@
 oryginal: Now came still Eevning on, and Twilight gray / Had in her sober Liverie all things clad
 przeklad: Nadszedł cichy Wieczór, a szary Zmierzch / w skromną swoją liberię odział wszystko
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: John Milton
 zrodlo: Raj utracony (Paradise Lost), ks. IV, w. 598–599 (wyd. 1674)
 

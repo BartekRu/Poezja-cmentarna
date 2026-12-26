@@ -1,6 +1,6 @@
 oryginal: illi mors gravis incubat / qui, notus nimis omnibus, / ignotus moritur sibi.
 przeklad: Ciężko śmierć przygniata tego, / kto, aż nazbyt znany wszystkim, / umiera nieznany sobie.
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Seneka
 zrodlo: Tiestes, w. 401–403 (pieśń chóru)
 

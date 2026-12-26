@@ -1,6 +1,6 @@
 oryginal: Praecipe lugubres / Cantus, Melpomene!
 przeklad: Naucz mnie żałobnych / pieśni, Melpomeno!
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Horacy
 zrodlo: Pieśni (Carmina) I 24, w. 2–3; motto pierwodruku „The Pleasures of Melancholy” (1747)
 

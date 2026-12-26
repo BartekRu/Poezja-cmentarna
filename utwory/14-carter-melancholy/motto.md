@@ -1,6 +1,6 @@
 oryginal: Let death and exile, and all other things which appear terrible be daily before your eyes, but chiefly death…
 przeklad: Niech śmierć i wygnanie, i wszystko inne, co wydaje się straszne, będzie codziennie przed twoimi oczami, a najbardziej śmierć…
-tlumacz: przekł. ang. Elizabeth Carter (1758); przekł. pol. własny
+tlumacz: przekł. ang. Elizabeth Carter (1758); przekł. pol. roboczy
 autor: Epiktet
 zrodlo: Podręcznik (Encheiridion) 21, w przekładzie Elizabeth Carter, All the Works of Epictetus (1758)
 

@@ -1,6 +1,6 @@
 oryginal: Calamitas virtutis occasio est.
 przeklad: Nieszczęście jest sposobnością dla cnoty.
-tlumacz: przekł. własny
+tlumacz: przekł. roboczy
 autor: Seneka
 zrodlo: O opatrzności (De providentia) 4, 6
 

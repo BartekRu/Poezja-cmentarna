@@ -445,6 +445,13 @@ Stosować w całym tomie. Nowe pozycje dopisywać przy każdym utworze. Kolumna 
 | consort (małżonek zmarłej) | małżonek | 42 | |
 | nursery | pokój dziecinny, izba | 42 | |
 | mimic shew (portret) | obraz, rysy | 42 | |
+| castaway | rozbitek | 43 | tytuł; przypis (1 Kor 9,27) |
+| wretch | nędzarz | 43 | |
+| chief (Anson) | wódz | 43 | małą literą, jak w oryginale; por. *Chieftain* (26) |
+| friends, comrades, mate (załoga) | druhy | 43 | archaiczna forma l. mn. |
+| Albion (w nr 43) | Albion | 43 | jak w nr 25 |
+| Adieu (okrzyk tonącego) | Bywaj! | 43 | por. *adieu* (35) |
+| gulfs | otchłanie | 43 | |
 
 ## Do decyzji
 - (brak)

@@ -91,7 +91,7 @@ Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Pro
 - Poz. 33–34: tekst bazowy zmieniony z wyd. Worcester 1795 (ECPA, paczka) na londyńskie wyd. 8 (1797, WWO) – do akceptacji; porównanie ze skanem 1797; kiedy XLIX wszedł do zbioru (wyd. 6, 1792?); sonety XXXVII i XLIV Th. Edwardsa (aluzja w „Celestinie”); Wordsworth i w. 14 sonetu XLIV; polskie przekłady (Polona).
 - Poz. 35: tekst według zbioru Mendeza (1767) – porównać z *The Works of David Mallet* (1759), zwłaszcza w. 41 (poprawione *my lip was sweet*); „Fair Margaret and Sweet William” i „Sweet William's Ghost” w „Reliques”; rok zmiany nazwiska Malloch → Mallet; polskie przekłady (Polona).
 - Poz. 36: porównanie z pierwodrukiem 1760 (Baskerville) i treść listu wikarego z Bowes; szczegóły prawdziwej historii (Wrightson/Railton, „The Bowes Tragedy” 1717) w źródle drukowanym; polskie przekłady (Polona).
-- Poz. 37: tekst ulotki dublińskiej z 1725 (Foxon T290) do porównania; czy w „Fair Margaret and Sweet William” (Child 74) jest motyw posagu; motto (Mickiewicz, 3. użycie – limit) do akceptacji; polskie przekłady (Polona).
+- Poz. 37: tekst ulotki dublińskiej z 1725 (Foxon T290) do porównania; czy w „Fair Margaret and Sweet William” (Child 74) jest motyw posagu; polskie przekłady (Polona).
 - Poz. 38: brzmienie notki wstępnej Percy'ego i porównanie z wyd. 1765; akt i scena piosenki z „The Queen of Corinth”; rok objęcia Easton Maudit (1753 czy 1756); polskie przekłady (Polona).
 - Poz. 39: porównanie z wyd. 1777 (Tyrwhitt, wyd. 1); brzmienie glosy *adente*; źródła słownictwa Chattertona (Kersey, Speght); data napisania „Ælli” (odpis 1769?); „Otello” IV 3 i „Wesołe kumoszki” IV 4 do sprawdzenia; tytuł i rok przekładu Vigny'ego przez A. Korzeniowskiego („Czatterton”, Kijów 1857); motto – pisownia *perished/perish'd* w wyd. 1807; polskie przekłady (Polona).
 - Poz. 40: porównanie tekstu (wyd. 1854) z wyd. 1777, 1791 albo Mantem 1802; data napisania (Goethe: przed „Wertherem”); rekord ody i recenzje 1777 w bazie *Spenserians*; brzmienie rubryki *Book of Common Prayer*; numer strofy u Spensera (FQ I 9, „żołnierz na posterunku”); motto – pisownia *muß* w *Hamburger Ausgabe*; polskie przekłady (Polona).
@@ -108,4 +108,6 @@ Stan na: 2026-12-26. Faza 0 zakończona (poz. 6 zaakceptowana). Rozdział I (Pro
 
 ## Uwagi z korekty Tomka
 - 2026-10-08, poz. 6: ogólna akceptacja stylu przekładu i szablonu.
+- 2026-12-26, poz. 37: motto z Mickiewicza (3. użycie) zaakceptowane.
+- 2026-12-26, poz. 39: tytuł polski „Pieśń minstrela” zatwierdzony.
 - Zmiany koncepcji (dwie części, słownik): patrz `ustalenia.md`.

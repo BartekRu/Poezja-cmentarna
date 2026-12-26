@@ -66,12 +66,12 @@ Kolejność: A i B → C i H → D, E, F, G. Po każdym etapie build, commit, pu
 |---|---|---|---|---|
 | A | Aneks „Polska recepcja” | cz. I, po rozdz. IX | `dodatki/aneks/` | K (3 teksty, wstępy, przypisy, przegląd przekładów) |
 | B | Noty o autorach (28) | cz. I, po aneksie | `dodatki/noty-o-autorach.md` | K |
-| C | Indeks pierwszych wersów (EN, PL) | koniec tomu | generowany przez build | – |
+| C | Indeks pierwszych wersów (EN, PL) | koniec tomu | generowany przez build | K (części wewnętrzne i proza: propozycja do akceptacji) |
 | D | Wstęp ogólny | początek cz. I | `wprowadzenie/02-wstep.md` | ~ szkic do rozbudowy (2000–3000 słów) |
 | E | Od tłumacza | początek cz. I | `wprowadzenie/01-od-tlumacza.md` | ~ szkic do uzgodnienia z praktyką (500–800 słów) |
 | F | Bibliografia opracowań | koniec tomu | do ustalenia | – (źródła tekstów i ilustracji składa build) |
 | G | Tytuł i kolofon | strona tytułowa, koniec tomu | `dodatki/kolofon.md` | – (propozycje dla Tomka) |
-| H | Build (docx, epub) i README | – | `build/`, `README.md` | ~ aneks i noty wchodzą do obu plików; zostają indeks, bibliografia, kolofon |
+| H | Build (docx, epub) i README | – | `build/`, `README.md` | ✓ aneks, noty, indeks; bibliografia i kolofon wejdą same, gdy powstaną pliki |
 
 **Otwarte po A i B (2026-12-26):**
 - Rydzewski: daty życia; słowo „dzieńka” (akap. 5); egzemplarz wyd. 1785.

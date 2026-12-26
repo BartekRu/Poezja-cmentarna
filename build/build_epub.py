@@ -203,6 +203,48 @@ def verse_count(stz):
     return n
 
 
+# --- indeks pierwszych wersów (ta sama logika co firstLines w build_docx.js) ---
+INDEX_WORDS = 6
+UP = "A-ZĄĆĘŁŃÓŚŹŻ"
+
+
+def tidy_line(s):
+    s = s.replace("*", "").strip()
+    s = re.sub(rf"^(['’„\"]?)([{UP}]{{2,}}(?: [{UP}]{{2,}})*)(?=[\s,]|$)", lambda m: m.group(1) + " ".join(w.capitalize() for w in m.group(2).split(" ")), s)
+    return re.sub(r"[\s,;:.—–-]+$", "", s)
+
+
+def part_label(h):
+    h = re.sub(r"^Wersy ", "w. ", re.sub(r"^Lines ", "ll. ", h[2:]))
+    return re.split(rf"\. (?=[{UP}])| \(", h)[0]
+
+
+def first_lines(blocks, is_pr):
+    flat = [l.strip() for b in blocks for l in b if l.strip() and not re.match(r"^@\d+$", l.strip())]
+    if is_pr:
+        if flat[0].endswith(","):  # po zwrocie do adresata zdanie biegnie dalej małą literą
+            flat[1] = re.sub(rf"^[{UP}]+", lambda m: m.group(0).lower(), flat[1])
+        return [(tidy_line(" ".join(" ".join(flat[:2]).split(" ")[:INDEX_WORDS])) + "…", "proza")]
+    out = []
+    for i, l in enumerate(flat):
+        if l.startswith("# "):
+            continue
+        h = part_label(flat[i - 1]) if i and flat[i - 1].startswith("# ") else ""
+        if i == 0 or h:
+            out.append((tidy_line(l), h))
+    return out
+
+
+def surname(a):
+    return re.sub(r"\s*\(.*\)$", "", a).split(",")[0].split(" ")[-1]
+
+
+def index_key(s):
+    alphabet = " aąbcćdeęfghijklłmnńoópqrsśtuvwxyzźż"
+    s = re.sub(r"\s+", " ", re.sub(r"[^\w\s]", "", s.lower())).strip()
+    return [alphabet.find(c) for c in s]
+
+
 # --- ilustracje ----------------------------------------------------------------
 IMG = os.path.join(ROOT, "ilustracje")
 img_meta = {r[0]: {"gdzie": r[1], "podpis": r[2], "zrodlo": r[3], "licencja": r[4]} for r in table_rows(os.path.join(IMG, "zrodla.md")) if len(r) >= 5}
@@ -307,6 +349,8 @@ figure img { max-width: 100%; max-height: 70vh; }
 figcaption { font-size: 0.75em; color: #6b5d45; text-align: center; margin-top: 0.4em; }
 .przyp p, .sl p { text-align: left; font-size: 0.9em; }
 .sl p { margin: 0 0 0.25em; padding-left: 1.2em; text-indent: -1.2em; }
+.ix p { text-align: left; font-size: 0.9em; margin: 0 0 0.25em; padding-left: 1.2em; text-indent: -1.2em; }
+.ix .nl { margin-top: 0.7em; }
 .sl .lit { font-size: 1.3em; text-align: left; color: #6b5d45; margin-top: 0.8em; }
 .ref { font-size: 0.8em; color: #8a7a5a; }
 .mark, mark { background-color: #fff0a0; color: inherit; }
@@ -459,6 +503,35 @@ def main():
         H.append(f"<p><strong>{inline(e['hw'])}</strong> – {senses}</p>")
     H.append("</div>")
 
+    # Indeks pierwszych wersów
+    autorzy = {u["k"]["autor"] for u in units}
+
+    def who(a):
+        s = surname(a)
+        s = f"{a[0]}. {s}" if any(surname(x) == s and x != a for x in autorzy) else s
+        return s + " (?)" if a.endswith("(?)") else s
+
+    def index(rows):
+        last = ""
+        for line, label, w, ref in sorted(rows, key=lambda r: index_key(r[0])):
+            L = index_key(line)[0]
+            cls = ' class="nl"' if last != "" and L != last else ""
+            last = L
+            lab = f" ({html.escape(label)})" if label else ""
+            H.append(f'<p{cls}>{inline(line)} <span class="ref">{html.escape(w)},</span> {ref}<span class="ref">{lab}</span></p>')
+
+    H.append('<h1>Indeks pierwszych wersów</h1><div class="ix">')
+    H.append("<p>Liczba oznacza numer utworu, wspólny dla obu części tomu. W nawiasie podano część utworu, jeśli ma on osobne części albo jest dany we fragmentach.</p>")
+    H.append("<h4>Oryginały angielskie</h4>")
+    index([(l, lab, who(u["k"]["autor"]), u["k"]["nr"]) for u in units for l, lab in first_lines(u["en"], is_prose(u["k"]))])
+    H.append("<h4>Przekłady polskie</h4>")
+    rows = [(l, lab, who(u["k"]["autor"]), u["k"]["nr"]) for u in units for l, lab in first_lines(u["pl"], is_prose(u["k"]))]
+    for D in annex_dirs:
+        k = kv(os.path.join(D, "karta.md"))
+        rows += [(l, lab, f'{surname(k["autor"])}, przeł. {surname(k["tlumacz"])}', "aneks") for l, lab in first_lines(stanzas(os.path.join(D, "tekst.txt")), is_prose(k))]
+    index(rows)
+    H.append("</div>")
+
     # Źródła
     H.append('<h1>Źródła tekstów</h1><div class="zr">')
     for u in units:
@@ -476,6 +549,13 @@ def main():
         for f, m in img_meta.items():
             H.append(f"<p><strong>{inline(m['gdzie'])}:</strong> {inline(m['podpis'])}. Źródło: {inline(m['zrodlo'])}. {inline(m['licencja'])}.</p>")
         H.append("</div>")
+
+    # Opcjonalne pliki końcowe
+    for name in ("bibliografia.md", "kolofon.md"):
+        p = os.path.join(ROOT, "dodatki", name)
+        if exists(p):
+            H.append(f"<h1>{inline(md_title(p))}</h1>")
+            H.append(markdown(p, skip_h1=True, hlevel=4))
 
     src = os.path.join(tmp, "antologia.html")
     with open(src, "w", encoding="utf-8") as f:

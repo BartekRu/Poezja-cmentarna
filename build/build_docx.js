@@ -3,7 +3,8 @@
 //   Część pierwsza (polska): karta, motto, wstęp, przekład, przypisy – bez oryginału
 //     potem aneks „Polska recepcja” (dodatki/aneks/) i noty o autorach (dodatki/noty-o-autorach.md)
 //   Część druga (angielska): oryginały w tej samej kolejności i numeracji
-//   Na końcu: Słownik dawnej angielszczyzny (zbierany z utwory/*/slownik.md), Źródła tekstów i ilustracji
+//   Na końcu: Słownik dawnej angielszczyzny (zbierany z utwory/*/slownik.md), Indeks pierwszych wersów
+//   (generowany z en.txt i pl.txt), Źródła tekstów i ilustracji, dodatki/bibliografia.md, dodatki/kolofon.md
 //   Ilustracje: ilustracje/rozdzial-<nr>.jpg, ilustracje/<NN>-*.jpg; podpisy w ilustracje/zrodla.md
 // Uruchomienie: npm install && npm run build. Pliku .docx nie edytuj ręcznie.
 
@@ -12,7 +13,7 @@ const path = require("path");
 const {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType,
   AlignmentType, BorderStyle, ShadingType, PageBreak, Header, Footer, PageNumber,
-  HeadingLevel, LevelFormat, VerticalAlign, ImageRun,
+  HeadingLevel, LevelFormat, VerticalAlign, ImageRun, TabStopType, LeaderType,
 } = require("docx");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -358,6 +359,58 @@ function dictionary(units) {
   return { properties: { page: PAGE }, ...runningHead("Słownik dawnej angielszczyzny"), children: kids };
 }
 
+// --- indeks pierwszych wersów -------------------------------------------------
+// Hasło daje początek utworu i początek każdej części wewnętrznej ("# …"); proza: pierwsze słowa.
+// Tę samą logikę ma build_epub.py (first_lines) – zmiany wprowadzaj w obu plikach.
+const INDEX_WORDS = 6; // tyle słów z prozy
+const tidyLine = (s) => s.replace(/[*]/g, "").trim()
+  .replace(/^(['’„"]?)(\p{Lu}{2,}(?: \p{Lu}{2,})*)(?=[\s,]|$)/u, (m, q, w) => q + w[0] + w.slice(1).toLowerCase().replace(/ \p{L}/gu, (c) => c.toUpperCase()))
+  .replace(/[\s,;:.—–-]+$/u, "");
+const partLabel = (h) => h.replace(/^# /, "").replace(/^Lines /, "ll. ").replace(/^Wersy /, "w. ").split(/\. (?=\p{Lu})| \(/u)[0];
+function firstLines(blocks, isPr) {
+  const flat = blocks.flat().map((l) => l.trim()).filter((l) => l && !/^@\d+$/.test(l));
+  // po zwrocie do adresata („Łaskawa Pani,”) zdanie biegnie dalej małą literą
+  if (isPr && /,$/.test(flat[0])) flat[1] = flat[1].replace(/^\p{Lu}+/u, (w) => w.toLowerCase());
+  if (isPr) return [{ line: `${tidyLine(flat.slice(0, 2).join(" ").split(" ").slice(0, INDEX_WORDS).join(" "))}…`, label: "proza" }];
+  const out = [];
+  flat.forEach((l, i) => {
+    if (/^# /.test(l)) return;
+    const h = i > 0 && /^# /.test(flat[i - 1]) ? partLabel(flat[i - 1]) : "";
+    if (i === 0 || h) out.push({ line: tidyLine(l), label: h });
+  });
+  return out;
+}
+function firstLineIndex(units) {
+  const key = (s) => s.toLowerCase().replace(/[^\p{L}\s]/gu, "").replace(/\s+/g, " ").trim();
+  const list = (rows, lang) => {
+    const coll = new Intl.Collator(lang);
+    rows.sort((a, b) => coll.compare(key(a.line), key(b.line)));
+    let letter = "";
+    return rows.map(({ line, label, who, ref }) => {
+      const L = key(line)[0], fresh = L !== letter && letter;
+      letter = L;
+      return new Paragraph({
+        tabStops: [{ type: TabStopType.RIGHT, position: CONTENT_W, leader: LeaderType.DOT }],
+        spacing: { before: fresh ? 140 : 0, after: 30 },
+        children: [new TextRun({ text: line, size: 21 }), new TextRun({ text: `\t${who}, `, size: 19, color: "6B5D45" }), new TextRun({ text: ref, size: 21 }), ...(label ? [new TextRun({ text: ` (${label})`, size: 19, color: "6B5D45" })] : [])],
+      });
+    });
+  };
+  const of = (f) => units.flatMap((u) => firstLines(u[f], isProse(u.k)).map((e) => ({ ...e, who: surnameIn(u.k.autor, units) + (/\(\?\)$/.test(u.k.autor) ? " (?)" : ""), ref: String(u.k.nr) })));
+  const annex = annexTexts.flatMap(({ k, txt }) => firstLines(txt, isProse(k)).map((e) => ({ ...e, who: `${surname(k.autor)}, przeł. ${surname(k.tlumacz)}`, ref: "aneks" })));
+  return { properties: { page: PAGE }, ...runningHead("Indeks pierwszych wersów"), children: [
+    heading("Indeks pierwszych wersów", 1),
+    new Paragraph({ children: runs("Liczba oznacza numer utworu, wspólny dla obu części tomu. W nawiasie podano część utworu, jeśli ma on osobne części albo jest dany we fragmentach.", { size: 20, color: "6B5D45" }), spacing: { after: 160 } }),
+    heading("Oryginały angielskie", 2), ...list(of("en"), "en"),
+    heading("Przekłady polskie", 2), ...list([...of("pl"), ...annex], "pl"),
+  ] };
+}
+// Dwaj autorzy o tym samym nazwisku (Wartonowie): dodaj inicjał
+function surnameIn(autor, units) {
+  const s = surname(autor);
+  return units.some((u) => surname(u.k.autor) === s && u.k.autor !== autor) ? `${autor[0]}. ${s}` : s;
+}
+
 // --- złożenie dokumentu ----------------------------------------------------
 const chapters = Object.fromEntries(pipeRows(path.join(ROOT, "rozdzialy.md")).map(([nr, t, il]) => [nr, { t, il }]));
 // utwory bez karta.md (np. same oryginały czekające na przekład) są pomijane
@@ -399,7 +452,7 @@ const authors = path.join(EXTRA, "noty-o-autorach.md");
 if (exists(authors)) sections.push(mdSection(authors));
 sections.push(partOpener("Część druga", "The Original Poems", "teksty oryginalne w tej samej kolejności i numeracji"));
 part(englishPoem, false);
-sections.push(dictionary(units));
+sections.push(dictionary(units), firstLineIndex(units));
 
 const back = [heading("Źródła tekstów", 1)];
 for (const u of units) if (exists(u.D("zrodlo.md"))) back.push(heading(`${u.k.nr}. ${u.k.autor}, ${u.k.tytul_en}`, 2), ...markdown(u.D("zrodlo.md"), true));
@@ -411,6 +464,8 @@ if (ilRows.length) {
   for (const [plik, m] of ilRows) back.push(new Paragraph({ spacing: { after: 100 }, children: [...runs(`${m.gdzie}: `, { bold: true, size: 20 }), ...runs(`${m.podpis}. Źródło: ${m.zrodlo}. ${m.licencja}.`, { size: 20 })] }));
 }
 sections.push({ properties: { page: PAGE }, ...runningHead("Źródła tekstów"), children: back });
+// Opcjonalne pliki końcowe
+for (const f of ["bibliografia.md", "kolofon.md"]) if (exists(path.join(EXTRA, f))) sections.push(mdSection(path.join(EXTRA, f)));
 
 const doc = new Document({
   creator: "Claude (przekład roboczy) / Tomek (redakcja)",

@@ -26,6 +26,7 @@ dodatki/        elementy całego tomu
                 z plikami karta.md (`utwor` = numer oryginału w tomie, `zrodlo` = krótki opis pod tekstem),
                 wstep.md, tekst.txt (jak pl.txt), przypisy.md, zrodlo.md
   noty-o-autorach.md  noty: `## Nazwisko, Imię (lata)`, akapit, wiersz z numerami utworów
+  bibliografia.md, kolofon.md  jeśli są w repo, build dołącza je na końcu tomu (po źródłach)
 rozdzialy.md    rozdziały: `nr | tytuł | ilustracja otwierająca`
 glosariusz.md   stałe odpowiedniki EN → PL
 status.md       postęp prac i otwarte sprawy
@@ -44,6 +45,8 @@ https://github.com/BartekRu/poezja-cmentarna/releases/download/robocza/antologia
 Lokalnie: `npm install`, potem `npm run build` (wynik w `wyjscie/`, poza repo). Build przerywa się, jeśli `en.txt` i `pl.txt` mają różny podział na akapity. Pliku .docx nie edytuj ręcznie: źródłem prawdy są pliki tekstowe.
 
 Wersja na czytnik (EPUB): `npm run epub` → `wyjscie/antologia-robocza.epub` (wymaga pandoc ≥ 3 i Pillow; fonty EB Garamond osadzane, jeśli są w `EPUB_FONTS` lub `~/.fonts/static`; data eksportu: zmienna `EKSPORT`).
+
+Indeks pierwszych wersów (angielski i polski) build składa sam z `en.txt`, `pl.txt` i tekstów aneksu; nie ma pliku źródłowego. Hasło dostaje początek utworu i każda część po nagłówku `# `, proza trafia do indeksu z pierwszymi słowami. Kolejność końca tomu: słownik, indeks, źródła tekstów i ilustracji, bibliografia, kolofon.
 
 Docelowy skład do druku (A5, Typst) powstanie później.
 
